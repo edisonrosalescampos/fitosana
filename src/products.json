@@ -295,6 +295,66 @@
         "cpe": "0725592395",
         "posology": "Adultos: Una cápsula dos veces al día."
     },
+    {
+        "sku": "NATURAL-PREMIUM-COLA-CABALLO",
+        "name": "Cola de Caballo",
+        "price": 8,
+        "short_description": "",
+        "description": "Ayuda en el tratamiento de la diuresis. Diurético eficaz que te ayuda a limpiar las vías urinarias y a eliminar la retención de líquido. Se recomienda en casos de litiasis renal (piedra en los riñones).", 
+        "category": "natural premium",
+        "img": "cola_caballo_np.png",
+        "elements": [
+            {"name": "COLA DE CABALLO, Polvo de planta entera (Equisetum arvense)", "qty": "300mg"}
+        ],
+        "approval_number": "06-2048/17",
+        "cpe": "0812256098",
+        "posology": "Adultos: Una cápsula tres veces al día."
+    },
+    {
+        "sku": "NATURAL-PREMIUM-OMEGA3",
+        "name": "Omega 3",
+        "price": 9,
+        "short_description": "",
+        "description": "Salud cardiovascular. Fortalece la función cerebral.", 
+        "category": "natural premium",
+        "img": "omega3_np.png",
+        "elements": [
+            {"name": "ACEITE DE PESCADO", "qty": "1000mg"},
+            {"name": "EPA", "qty": "180mg"},
+            {"name": "DHA", "qty": "120mg"}
+        ],
+        "approval_number": "25-0644",
+        "cpe": "1025598574",
+        "posology": "Adultos: Una (1) cápsula al día preferiblemente con la comida."
+    },
+    {
+        "sku": "NATURAL-PREMIUM-LGLUTAMINA",
+        "name": "L-glutamina",
+        "price": 8,
+        "short_description": "",
+        "description": "Facilita la recuperación y aumento de la masa muscular.", 
+        "category": "natural premium",
+        "img": "l_glutamina_np.png",
+        "elements": [
+            {"name": "L-glutamina (L-Glutamine)", "qty": "500mg"}
+        ],
+        "approval_number": "128.369",
+        "cpe": "0218435835",
+        "posology": "Tomar 1 cápsula después del entrenamiento y 2 cápsulas antes de dormir."
+    },
+    {
+        "sku": "NATURAL-PREMIUM-DIGESTIL",
+        "name": "Digestil",
+        "price": 8,
+        "short_description": "",
+        "description": "Producto a base de enzimas digestivas de la papaya y de la piña, con limoncillo, que proporcionan nutrientes y favorecen su aprovechamiento por parte del organismo, mejorando la digestión.", 
+        "category": "natural premium",
+        "img": "digestil_np.png",
+        "elements": [],
+        "approval_number": "137.419",
+        "cpe": "0720482486",
+        "posology": "Tomar 1 cápsula antes o después de las comidas."
+    },
 
 
 
@@ -2472,22 +2532,6 @@
         "hidden": true
     },
     {
-        "sku": "NATURAL-PREMIUM-COLA-CABALLO",
-        "name": "Cola de Caballo",
-        "price": 8,
-        "short_description": "",
-        "description": "Ayuda en el tratamiento de la diuresis. Diurético eficaz que te ayuda a limpiar las vías urinarias y a eliminar la retención de líquido. Se recomienda en casos de litiasis renal (piedra en los riñones).", 
-        "category": "natural premium",
-        "img": "cola_caballo_np.png",
-        "elements": [
-            {"name": "COLA DE CABALLO, Polvo de planta entera (Equisetum arvense)", "qty": "300mg"}
-        ],
-        "approval_number": "06-2048/17",
-        "cpe": "0812256098",
-        "posology": "Adultos: Una cápsula tres veces al día.",
-        "hidden": true
-    },
-    {
         "sku": "NATURAL-PREMIUM-CENTELLA-ASIATICA",
         "name": "Centella Asiática",
         "price": 9,
@@ -2501,6 +2545,6 @@
         "approval_number": "A-000.00",
         "cpe": "000000000",
         "posology": "Adultos: Una cápsula tres veces al día.",
-        "hidden":true
+        "hidden": true
     }
 ]
